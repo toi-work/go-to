@@ -1,0 +1,32 @@
+*{box-sizing:border-box}
+body{margin:0;background:#f7f7f2;color:#20221e;font:15px Arial,"Hiragino Sans",sans-serif}
+header,footer,.row,button{display:flex;align-items:center;gap:10px}
+header{padding:21px 5%;border-bottom:1px solid #dedfd6}
+h1{margin:0;font-size:25px;letter-spacing:-1.5px}
+.logo,#submit{background:#244d40;color:white}
+.logo{display:grid;place-items:center;width:34px;height:34px;border-radius:10px;font-size:24px}
+small,footer,.label{color:#64685f;font-size:12px}
+.end{margin-left:auto}
+main{max-width:842px;margin:clamp(20px,9vh,50px) auto;padding:0 22px}
+.label{font:bold 12px monospace;letter-spacing:1.6px;color:#35604e}
+p{line-height:1.8;color:#595e56;margin:0 0 28px}
+form,article{background:white;border:1px solid #cccec4;border-radius:20px;padding:20px;box-shadow:0 5px 15px #23382b08}
+form:focus-within{border-color:#46715f}
+textarea{display:block;resize:vertical;width:100%;min-height:122px;font:inherit;line-height:1.8;border:none;outline:none}
+button{cursor:pointer;font:inherit;border:none;background:transparent;color:inherit}
+#submit{padding:13px 20px;border-radius:12px;font-weight:bold}
+#submit:hover{background:#16392d}
+footer{margin:13px 4px 38px;line-height:1.6}
+h2{font-size:16px;margin:0}
+section{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:15px}
+section button{padding:18px;align-items:start;flex-direction:column;text-align:left;border-radius:15px;border:1px solid #dedfd6;background:#fff;line-height:1.6;font-size:14px}
+section button:hover{border-color:#46715f}
+strong{width:100%;display:flex;justify-content:space-between;align-items:center}
+strong:after{content:'↗';color:#676d65}
+i{display:grid;place-items:center;border-radius:9px;width:38px;height:38px;font:22px Arial;background:#dcf1db;color:#24523c}
+button:nth-child(2) i{background:#ffe7cd;color:#954519}
+button:nth-child(3) i{background:#e8e4ff;color:#594798}
+article{margin-bottom:34px}
+#answer{white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.9}
+#copy{font-size:13px;text-decoration:underline}
+@media(max-width:620px){section{grid-template-columns:1fr}section button{gap:5px}header{padding:15px}main{padding:0 15px}footer{margin-bottom:24px}}
